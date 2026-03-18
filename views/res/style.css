@@ -1,0 +1,187 @@
+
+
+html,body{
+    background-image: url('lavender.avif');
+    font-family: 'Calibri';
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.reg-form{
+    background-color: #D6CDEA;
+    width: 25%;
+    padding: 3em;
+    margin: 1em auto;
+    border-radius: 50px;
+    box-shadow: 2px 2px 5px 0px #11666677;
+}
+input{
+    width: 95%;
+    margin: 1em auto;
+    margin-top: 0em;
+    padding: .5em .2em;
+}
+label{
+    font-size: .8em;
+    color: #337777;
+}
+input[type='submit']{
+    width: 97.5%;                                   
+    background-color: #c154c1;
+    color: #fffefe;
+    outline: none;
+    border: none;
+    padding: .8em .2em;
+    border-radius: 2px;
+}
+input[type='submit']:hover{
+    background-color: #7C679B ;
+    color: #9966ff;
+}
+.nav{
+    background-image: url('https://www.google.com/imgres?q=background%20color%20minimalist&imgurl=https%3A%2F%2Fimages.wallpapersden.com%2Fimage%2Fdownload%2Fminimal-colorful-mountains_a2dua2aUmZqaraWkpJRnamtlrWZpbWs.jpg&imgrefurl=https%3A%2F%2Fwallpapersden.com%2Fminimal-colorful-mountains-wallpaper%2F&docid=sJXO6T0TzwONbM&tbnid=3HX6Vy1KVsVcrM&vet=12ahUKEwirttbT0YWTAxXgsFYBHbonBroQM3oFCIEBEAA..i&w=2560&h=1486&hcb=2&ved=2ahUKEwirttbT0YWTAxXgsFYBHbonBroQM3oFCIEBEAA');
+    margin: 20px;
+    display: flex;
+    border-radius: 30px;
+    flex-direction: row;
+    align-items: center;
+    max-height: 50px;
+    box-shadow: 2px 2px 5px 0px;
+}
+.nav-right{
+    display: block;
+    width: 20%;
+    margin: 0px;
+    margin-left: auto;
+}
+.nav-left{
+    display: block;
+    width: 20%;
+    margin-right: auto;
+}
+.nav-right ul{
+    list-style-type: none;
+    margin: 0px;
+}   
+.nav-right li{
+    display: inline-block;
+    padding: 1em;
+}
+.nav-right li:hover{
+    background-color: #7C679B;
+}
+.nav-left{
+    display: inline-block;
+    width: 70%;
+    margin-right: auto;
+    text-align: left;
+}
+.nav-left ul{
+    list-style-type: none;
+    margin: 5px;
+}
+.nav-left li{
+    display: inline-block;
+    padding: 1em;
+}
+.nav-left li:hover{
+    background-color:#7C679B;
+}
+.logo{
+    background-image: url('logoo.-removebg-preview.png');
+    background-position: center;
+    background-size: 50px 50px;
+    background-repeat: no-repeat;
+}
+a{
+    text-decoration: none;
+    color: #116666;
+}
+.title{
+    text-align: center;
+    color: #7C679B;
+    font-size: 1.5em;
+}
+.alert{
+    text-align: center;
+    color: #ee6666;
+    font-size: 1em;
+}
+.container{position: relative;
+        margin: 1em auto;
+        min-height: 40vh;
+        min-width: 50vh;
+        width: 80%;
+        background-color:#D6CDEA;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 2px 2px 5px 2px #11666677;
+}
+.banner{width: 100%;
+       background-image: url('bannerbg.jpg');
+       background-size: cover;
+       background-position: center;
+       height: 20vh;
+
+
+}
+#banner-propic{background-color:#7C679B;
+       border-radius: 50%;
+       width: 20vh;
+       height: 20vh;
+       position: absolute;
+       top: 10vh;
+       left:10vh;
+       box-shadow: 2px 2px 5px 2px #11666677;
+       
+}
+#banner-name{ 
+        position: absolute;
+         top: 15vh;
+         left:32vh;
+         font-size: 2em;
+         color: #bbffff;
+
+}
+.post-container{ overflow:hidden;
+       width: 50%;
+       margin: auto;
+       margin-top: 10vh;
+       overflow: hidden;
+    
+}
+#post-area{
+    width: 100%;
+    resize: none;
+    box-sizing: border-box;
+    border-radius: 50px;
+    padding: 1em 1em;
+}
+#post-btn{margin: 1em auto;
+    width: 100%; }
+.post{
+    width: 100%;
+    border: solid .5px;
+    border-color: #337777;
+    border-radius: 15px;
+    margin: .2em auto;
+    box-sizing: border-box;
+    padding: .5em;
+    border-radius: 5px;
+    color: #337777;
+}
+.post-content{
+    margin-left: 2em;
+    margin-top: .5em;
+}
+.timeline-container{
+    position: relative;
+    margin: 1em auto;
+    min-height:40vh;
+    min-width: 50vh;
+    width: 60%;
+    background-color: #D6CDEA;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 2px 2px 5px 2px #11666677;
+    padding: 2em;
+}

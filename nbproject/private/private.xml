@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/xampp/htdocs/socmed_apostroe/db/dbconnect.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_apostroe/models/register_account.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_apostroe/views/footer.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_apostroe/views/header.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_apostroe/index.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_apostroe/views/res/style.css</file>
+            <file>file:/C:/xampp/htdocs/socmed_apostroe/profile.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_apostroe/models/login_account.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_apostroe/models/logout_account.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_apostroe/login.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_apostroe/timeline.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_apostroe/models/add_post.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_apostroe/models/load_account_post.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_apostroe/models/load_all_post.php</file>
+        </group>
+    </open-files>
+</project-private>
